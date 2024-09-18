@@ -12,10 +12,10 @@
 - Streak Bonuses: Streaks will be rewarded with additional SP, enhancing a participant's final score. Previous Streaks achievements continue working in RoSctober
 - Hall of Fame: Lifetime bonuses boost your Sloth Points during the RoSctober Race.
 ### Prizes
-- Prize Pool: 10000 USDT
+- Prize Pool: 10000 USDC
 - Prize Eligibility: Participants who accumulate at least 100 SP during the RoSctober Race will qualify to claim a prize. 
 - KYC Requirement: To claim the prize, winners must complete a KYC verification.
-- Prize Currency: All winnings will be distributed in NEAR USDT.
+- Prize Currency: All winnings will be distributed in NEAR USDC.
 - Prize Claim Period: Until December 4, 2024 all winners must claim their prize. Unclaimed prizes would not be available for claims and will be transferred to the next contest pool.
 ### Legal and Compliance
 - Legal Restrictions: Individuals who are residents of a country, state, province, or territory where Swiss law or local law prohibits participating or receiving a Prize in the Hackathon (Including but not limited to: Cuba, Iran, North Korea, Russia, and the following regions of Ukraine: Crimea, Donetsk, and Luhansk) or an entity or person restricted by the United States and Swiss law export controls and sanctions will not be able to claim any prize in the Race.
